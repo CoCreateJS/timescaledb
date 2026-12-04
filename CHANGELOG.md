@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/timescaledb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([2d9b046](https://github.com/CoCreateJS/timescaledb/commit/2d9b0469fc27c751c84375d72cf93a766d0f757d))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([6a2f4b2](https://github.com/CoCreateJS/timescaledb/commit/6a2f4b20a97496957092e877bdba530d8ac8e02d))
+* update server dependencies and database behavior ([9432ce4](https://github.com/CoCreateJS/timescaledb/commit/9432ce4089eb88641ba5cf8758cb5283fc308546))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/timescaledb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
