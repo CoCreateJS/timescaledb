@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/timescaledb/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([a215c4e](https://github.com/CoCreateJS/timescaledb/commit/a215c4e9d5537e023e94a452ee14f90c1cd86eaf))
+
 ## [3.0.1](https://github.com/CoCreateJS/timescaledb/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
